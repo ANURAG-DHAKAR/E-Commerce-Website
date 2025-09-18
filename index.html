@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Store</title>
+  <link rel="icon" href="data:image/jpeg;base64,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">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+     #qw1{ background: linear-gradient(45deg, #2117e5, #ff6b6b);
+            border-top-left-radius:60px ;
+}
+    body {
+      background-color: #233344;
+    }
+    .card {
+      transition: 0.3s;
+      background-color: rgb(200, 195, 195);
+    }
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    }
+    #catalog {
+      height: 600px;
+      overflow-y: auto;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 22px;
+      margin-left: 2%;
+
+    }
+    .cart-page {
+      display: none;
+    }
+    #GrandTotal{ color: wheat;}
+    #YourShopping{color: wheat;}
+    #selectcategory{ color: rgb(255, 255, 255);}
+  </style>
+</head>
+<body onload="initStore()" class="container-fluid">
+
+  <nav id="qw1" class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand"><i class="bi bi-bag-fill"></i> E-Store</a>
+      <div class="d-flex">
+        <button class="btn btn-light position-relative" onclick="showCart()">
+          <i class="bi bi-cart4"></i> Cart
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="main-page">
+    <div class="row mt-3">
+      <div class="col-2">
+        <label id="selectcategory" class=" border border border-radius-2">Select Category</label>
+        <select class="form-select mt-2" id="categorySelect"></select>
+      </div>
+
+      <div class="col-10">
+        <div class="d-flex flex-wrap" id="catalog"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="cart-page" class="cart-page mt-4">
+    <h3 id="YourShopping" class="text-center mb-3">🛒 Your Shopping Cart</h3>
+    <table class="table table-bordered">
+      <thead class="table-dark">
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Total</th>
+          <th>Remove</th>
+        </tr>
+      </thead>
+      <tbody id="cartTable"></tbody>
+    </table>
+    <h4 class="text-end me-3 " id="GrandTotal">Grand Total: $<span id="grandTotal">0</span></h4>
+    <div class="text-center">
+      <button class="btn btn-success">Proceed to Checkout</button>
+      <button class="btn btn-secondary" onclick="backToStore()">Back to Store</button>
+    </div>
+  </div>
+
+  <script>
+    let allProducts = [];
+    let cart = [];
+
+    function initStore() {
+      loadProducts();
+      loadCategories();
+    }
+
+    function loadProducts(category = "All") {
+      document.getElementById("catalog").innerHTML = "";
+      fetch("https://fakestoreapi.com/products")
+        .then(res => res.json())
+        .then(data => {
+          allProducts = data;
+          let filtered = category === "All" ? data : data.filter(p => p.category === category);
+
+          for (let item of filtered) {
+            let div = document.createElement("div");
+            div.className = "card m-2 p-2";
+            div.style.width = "230px";
+
+            div.innerHTML = `
+              <img src="${item.image}" height="180" class="card-img-top p-2">
+              <div class="card-body" style="height: 180px; overflow: hidden;">
+                <h6 class="text-truncate">${item.title}</h6>
+                <p class="text-muted">$${item.price}</p>
+                <span class="bi bi-star-fill text-warning"></span> ${item.rating.rate} (${item.rating.count})
+              </div>
+              <div class="card-footer text-center">
+                <button class="btn btn-sm btn-danger w-100" onclick="addToCart(${item.id})">
+                  <i class="bi bi-cart4"></i> Add to Cart
+                </button>
+              </div>
+            `;
+            document.getElementById("catalog").appendChild(div);
+          }
+        });
+    }
+
+    function loadCategories() {
+      fetch("https://fakestoreapi.com/products/categories")
+        .then(res => res.json())
+        .then(data => {
+          data.unshift("All");
+          let select = document.getElementById("categorySelect");
+
+          for (let item of data) {
+            let option = document.createElement("option");
+            option.text = item.toUpperCase();
+            option.value = item;
+            select.appendChild(option);
+          }
+
+          select.addEventListener("change", function () {
+            loadProducts(this.value);
+          });
+        });
+    }
+
+    function addToCart(id) {
+      let product = allProducts.find(p => p.id === id);
+      let existing = cart.find(p => p.id === id);
+
+      if (existing) {
+        existing.qty++;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      document.getElementById("cartCount").innerText = cart.reduce((sum, p) => sum + p.qty, 0);
+    }
+
+    function showCart() {
+      document.getElementById("main-page").style.display = "none";
+      document.getElementById("cart-page").style.display = "block";
+
+      let cartTable = document.getElementById("cartTable");
+      cartTable.innerHTML = "";
+      let grandTotal = 0;
+
+      for (let item of cart) {
+        let row = `<tr>
+          <td>${item.title}</td>
+          <td>$${item.price}</td>
+          <td>${item.qty}</td>
+          <td>$${(item.price * item.qty).toFixed(2)}</td>
+          <td><button class="btn btn-sm btn-danger" onclick="removeFromCart(${item.id})">X</button></td>
+        </tr>`;
+        cartTable.innerHTML += row;
+        grandTotal += item.price * item.qty;
+      }
+
+      document.getElementById("grandTotal").innerText = grandTotal.toFixed(2);
+    }
+
+    function removeFromCart(id) {
+      cart = cart.filter(item => item.id !== id);
+      showCart();
+      updateCartUI();
+    }
+
+    function backToStore() {
+      document.getElementById("main-page").style.display = "block";
+      document.getElementById("cart-page").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
